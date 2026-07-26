@@ -1,0 +1,98 @@
+import { CommentaryEntry } from '@src/models/Match.model';
+
+export const COMMENTARY: Record<string, CommentaryEntry[]> = {
+  'match-1': [
+    {
+      id: 'c1-1',
+      over: '16.4',
+      text: 'FOUR! David drives through extra cover. AUS need 45 from 20.',
+      runs: 4,
+      isWicket: false,
+      timestamp: '2026-07-24T16:42:00Z',
+    },
+    {
+      id: 'c1-2',
+      over: '16.3',
+      text: 'Single taken to deep mid-wicket.',
+      runs: 1,
+      isWicket: false,
+      timestamp: '2026-07-24T16:41:30Z',
+    },
+    {
+      id: 'c1-3',
+      over: '16.2',
+      text: 'WICKET! Maxwell holes out to long-on. Chahal strikes!',
+      runs: 0,
+      isWicket: true,
+      timestamp: '2026-07-24T16:41:00Z',
+    },
+    {
+      id: 'c1-4',
+      over: '16.1',
+      text: 'SIX! Maxwell goes big over long-off.',
+      runs: 6,
+      isWicket: false,
+      timestamp: '2026-07-24T16:40:30Z',
+    },
+    {
+      id: 'c1-5',
+      over: '15.6',
+      text: 'Dot ball. Pressure building on the batting side.',
+      runs: 0,
+      isWicket: false,
+      timestamp: '2026-07-24T16:40:00Z',
+    },
+    {
+      id: 'c1-6',
+      over: '15.5',
+      text: 'Two runs through the gap at point.',
+      runs: 2,
+      isWicket: false,
+      timestamp: '2026-07-24T16:39:30Z',
+    },
+  ],
+  'match-2': [
+    {
+      id: 'c2-1',
+      over: '32.0',
+      text: 'End of over 32. PAK 195/3. Required rate climbing.',
+      runs: 0,
+      isWicket: false,
+      timestamp: '2026-07-24T14:20:00Z',
+    },
+    {
+      id: 'c2-2',
+      over: '31.4',
+      text: 'FOUR! Babar finds the boundary through covers.',
+      runs: 4,
+      isWicket: false,
+      timestamp: '2026-07-24T14:19:30Z',
+    },
+    {
+      id: 'c2-3',
+      over: '31.3',
+      text: 'WICKET! Rizwan edges behind to the keeper.',
+      runs: 0,
+      isWicket: true,
+      timestamp: '2026-07-24T14:19:00Z',
+    },
+  ],
+  'match-5': [
+    {
+      id: 'c5-1',
+      over: '19.2',
+      text: 'All out! Australia win by 16 runs.',
+      runs: 0,
+      isWicket: true,
+      timestamp: '2026-07-23T12:45:00Z',
+    },
+    {
+      id: 'c5-2',
+      over: '19.1',
+      text: 'WICKET! Starc cleans up the tail. Pakistan 152 all out.',
+      runs: 0,
+      isWicket: true,
+      timestamp: '2026-07-23T12:44:30Z',
+    },
+  ],
+};
