@@ -94,23 +94,6 @@ Run tests with:
 npm test
 ```
 
-## Request flow diagram
-
-```mermaid
-flowchart TD
-    A[Client request] --> B[server.ts]
-    B --> C[Express middleware]
-    C --> D[app.use(Paths._, BaseRouter)]
-    D --> E[apiRouter]
-    E --> F[MatchRoutes]
-    F --> G[MatchService]
-    G --> H[data/matches.ts]
-    G --> I[data/commentary.ts]
-    H --> J[sendSuccess(res, data)]
-    I --> J
-    J --> K[JSON response to frontend]
-```
-
 ### How the flow works
 
 1. The request enters [backend/src/server.ts](backend/src/server.ts), where Express applies middleware such as CORS, JSON parsing, and routing.
